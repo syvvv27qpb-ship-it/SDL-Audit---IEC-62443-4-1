@@ -19,7 +19,7 @@ We audit the **Secure Development Lifecycle (SDL)** of **RASol GmbH** and its pr
 |---|---|---|---|
 | 1 | Auditor | 3-year audit programme, audit plans, audit team and auditee roles (Excel) | Completed |
 | 2 | Auditor | Audit criteria catalogue with required objective evidence (Excel) | Completed |
-| 3 | Auditee | Answer another team's audit questions based on the case study | Planned |
+| 3 | Auditee | Answer another team's audit questions based on the case study | In Progress |
 | 4 | Auditor | Rate the auditee's answers against the evidence; management summary (≤ 300 words) | Planned |
 
 ---
@@ -46,7 +46,8 @@ The programme covers all 47 IEC 62443-4-1 requirements over three years:
 3. **Engineering chain as one unit:** SR → SD → SI → SVV are audited on the same release and traced through DOORS.
 4. **Outputs last:** SG builds on SR, SD and SVV results, followed by re-audits and the closing audit.
 
-The programme also defines the audit team and its competencies, risks and opportunities, and KPIs (e.g. requirement coverage, closure rate of nonconformities). Each element is referenced to the matching ISO 19011 clause (5.1–5.7).
+The programme also defines the audit team and its competencies, risks and opportunities, and KPIs (e.g. requirement coverage, closure rate of nonconformities). Each element is referenced to the matching ISO 19011 clause (5.1–5.7)
+
 
 ### Audit plans (AP-27-01 and AP-28-01)
 Our assigned scope is **19 requirements: SM-1–SM-13, SD-1–SD-4 and SI-1–SI-2**. SR-1–SR-5 belong to AP-28-01 but are audited by an external IEC 62443 auditor using a separate checklist.
@@ -62,11 +63,23 @@ The plans include a day-by-day schedule, work assignments, auditee roles and con
 
 ---
 
+## Completed: Package 2 – Audit criteria and evidence catalogue
+For the 19 requirements in our scope (SM-1–SM-13, SD-1–SD-4, SI-1–SI-2), the catalogue turns each IEC 62443-4-1 requirement into concrete audit questions. For each requirement it records:
+
+- the requirement text and its intent
+- the **required objective evidence**: documents, records, interviews and on-site observation - the rating basis (fulfilled, partially fulfilled, not fullfilled) used later in Package 4
+
+**Design principles**
+1. **Evidence over statements:** each question names a verifiable artefact (e.g. process description, review record, signed build log), not just a yes/no answer.
+2. **Traceable to the plans:** each criterion is mapped to its audit (AP-27-01 or AP-28-01) and to the planned audit methods.
+3. **Ready for rating:** the expected evidence is the reference point for judging the auditee's answers in Package 4.
+
+The catalogue follows ISO 19011 clauses 6.3.4 (work documents) and 6.4.6–6.4.7 (collecting evidence and generating findings).
+
 ## Planned work
 
-- **Package 2:** Finish the Excel catalogue that pairs each assigned requirement with the objective, verifiable evidence needed to rate it as *fulfilled*, *partially fulfilled* or *not fulfilled*.
-- **Package 3 (auditee role):** Answer the audit questions prepared by our assigned auditor team, based on the case study.
-- **Package 4:** Rate the auditee's answers against the defined evidence and write a management summary that ranks the security gaps by risk to guide a 2-year improvement roadmap.
+- **Package 3 (auditee role):** Answer the audit questions prepared by our assigned auditor team (Team 11), based on the case study.
+- **Package 4:** Rate the auditee's answers against our defined evidence and write a management summary that ranks the security gaps by risk to guide a 2-year improvement roadmap.
 
 ---
 
